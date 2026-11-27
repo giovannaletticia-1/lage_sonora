@@ -82,16 +82,21 @@ h1, h2, h3 {
     padding: 40px;
 }
 
+.cartaz {
+    padding: 40px;
+}
+
+
 .cartaz-principal{
     background-color: var(--caixa-dagua);
     color: #FFFFFF;
     flex: 2;
+}
 
-h1{
+.cartaz-principal h1{
     font-size: 132px;
     max: width 9ch; 
     }
-}
 
 
 .cartaz-lateral{
@@ -116,8 +121,7 @@ h1{
     color: var(--branco);
     font-weight: 700;
     text-decoration: none;
-    padding-block: 16px;
-    padding-inline: 28px;
+    padding: 16px 28px;
     border: none;
     font-family: var(--fonte-texto);
     font-size: 17px;
@@ -207,15 +211,10 @@ h1{
     border-top: 6px solid var(--tinta);
     padding-top: 20px;
     flex: 1;
-
-    h3{
-        font-size: 32px;
-        margin-block: 8px 12px;
-    }
 }
 
 .passo-numero{
-    font: var(--fonte-cartaz);
+    font-family: var(--fonte-cartaz);
     font-size: 96px;
     font-weight: 900;
     line-height: 1;
@@ -223,19 +222,23 @@ h1{
 
 }
 
+.passo h3{
+    font-size: 32px;
+    margin-block: 8px 12px;
+}
+
 .rodape{
     margin-top: 120px;
     background-color: var(--tinta);
     color: var(--concreto);
     padding-block: 56px;
+}
 
-    h4{
-        font: var(--fonte-cartaz);
-        font-size: 28px;
-        color: var(--fita);
-        margin-bottom: 12px;
-    }
-
+.rodape h4{
+    font-family: var(--fonte-cartaz);
+    font-size: 28px;
+    color: var(--fita);
+    margin-bottom: 12px;
 }
 
 .rodape-colunas{
@@ -246,7 +249,6 @@ h1{
 
 .rodape-coluna{
     flex: 1;
-
 }
 
   
